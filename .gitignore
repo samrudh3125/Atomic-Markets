@@ -1,0 +1,57 @@
+# Root-level
+node_modules/
+.DS_Store
+*.log
+
+# Ignore image editors' temp files
+*.swp
+*.swo
+*.tmp
+
+# Backend
+/backend/node_modules/
+/backend/dist/
+/backend/build/
+/backend/*.log
+
+# TypeScript build output
+/backend/**/*.tsbuildinfo
+
+# Frontend
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+/frontend/.turbo/
+/frontend/coverage/
+/frontend/*.log
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment files (if you add them)
+**/.env
+.env
+.env.local
+.env.*.local
+
+
+# some file for eliza, (didnt get time to sort)
+./backend/eliza/eliza-starter/node_modules
+./backend/eliza/eliza-starter/.env
+./backend/eliza/eliza-starter/dist/
+./backend/eliza/eliza-starter/db.sqlite
+./backend/eliza/eliza-starter/.idea
+./backend/eliza/eliza-starter/.tee-cloud
+./backend/eliza/eliza-starter/*.ts
+
+# genearl files for eliza
+**/dist
+**/build
+**/data
+**/cache
